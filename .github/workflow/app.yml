@@ -1,0 +1,11 @@
+name : python CI
+on:[push]
+jobs:
+bulid:
+runs-on:ubumtu-latest
+steps:
+-uses:actions/checkout@v3
+-uses:actions/setup-python@v4
+with:
+python-version:'3x'
+-run:pytthon app.py
